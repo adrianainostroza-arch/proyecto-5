@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <header>
+    <h1>TaskFlow</h1>
+    <p class="subtitulo">Gestión de tareas</p>
+  </header>
+
+  <main>
+    <form id="form-tarea">
+      <input type="text" id="input-tarea" placeholder="¿Qué necesitás hacer?" autocomplete="off" required />
+      <button type="submit">Agregar</button>
+    </form>
+    <p id="feedback-input" class="feedback"></p>
+
+    <div class="acciones">
+      <button id="btn-cargar-api">Cargar tareas de ejemplo (API)</button>
+    </div>
+
+    <ul id="lista-tareas"></ul>
+  </main>
+
+  <div id="notificacion" class="notificacion oculta"></div>
+
+  <!-- Sin type="module": se puede abrir el archivo directo con doble clic -->
+  <script src="index.js"></script>
+</body>
+</html>
